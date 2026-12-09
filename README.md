@@ -9,6 +9,7 @@ Repositorio del módulo 1 del Course Frontend (DEV.F): ejercicios y proyectos de
 | 1 | Introducción a JavaScript: tipos de dato con `typeof` | [`tipos-de-dato.js`](tipos-de-dato.js) |
 | 2 | Comparaciones y decisiones: evaluador de notas | [`evaluador-notas.js`](evaluador-notas.js) |
 | 3 | Arreglos y ciclos: clasificación de frutas | [`clasificacion-frutas.js`](clasificacion-frutas.js) |
+| 4 | Funciones: seguimiento de libros | [`seguimiento-libros.js`](seguimiento-libros.js) |
 
 ## Cómo ejecutar
 
