@@ -11,6 +11,7 @@ Repositorio del módulo 1 del Course Frontend (DEV.F): ejercicios y proyectos de
 | 3 | Arreglos y ciclos: clasificación de frutas | [`clasificacion-frutas.js`](clasificacion-frutas.js) |
 | 4 | Funciones: seguimiento de libros | [`seguimiento-libros.js`](seguimiento-libros.js) |
 | 5 | Objetos: objeto libro | [`objeto-libro.js`](objeto-libro.js) |
+| 6 | Intro al DOM: caja de comentarios | [`caja-comentarios/`](caja-comentarios/) · [demo](https://caleroam.github.io/js-desde-cero/caja-comentarios/) |
 
 ## Cómo ejecutar
 
