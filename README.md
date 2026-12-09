@@ -12,6 +12,7 @@ Repositorio del módulo 1 del Course Frontend (DEV.F): ejercicios y proyectos de
 | 4 | Funciones: seguimiento de libros | [`seguimiento-libros.js`](seguimiento-libros.js) |
 | 5 | Objetos: objeto libro | [`objeto-libro.js`](objeto-libro.js) |
 | 6 | Intro al DOM: caja de comentarios | [`caja-comentarios/`](caja-comentarios/) · [demo](https://caleroam.github.io/js-desde-cero/caja-comentarios/) |
+| 7 | Dominando el DOM: generador de contraseñas | [`generador-passwords/`](generador-passwords/) · [demo](https://caleroam.github.io/js-desde-cero/generador-passwords/) |
 
 ## Cómo ejecutar
 

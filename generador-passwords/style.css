@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #14131b, #08070b);
+  color: #e6e5ea;
+  font-family: 'Courier New', monospace;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 540px;
+  padding: 16px;
+}
+
+h1 {
+  text-align: center;
+  color: #817d92;
+  font-size: 22px;
+}
+
+.resultado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #24232c;
+  padding: 18px 24px;
+  margin-bottom: 4px;
+}
+
+#password {
+  font-size: 28px;
+  word-break: break-all;
+}
+
+#password.vacio {
+  color: #54525e;
+}
+
+#copiar {
+  background: none;
+  border: 1px solid #a4ffaf;
+  color: #a4ffaf;
+  padding: 6px 12px;
+  margin-left: 12px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#copiar:hover {
+  background: #a4ffaf;
+  color: #18171f;
+}
+
+.copiado {
+  min-height: 20px;
+  margin: 0 0 12px;
+  text-align: right;
+  color: #a4ffaf;
+  font-size: 14px;
+}
+
+.tarjeta {
+  background: #24232c;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.numero {
+  color: #a4ffaf;
+  font-size: 28px;
+}
+
+input[type='range'] {
+  width: 100%;
+  accent-color: #a4ffaf;
+}
+
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.opcion input {
+  width: 18px;
+  height: 18px;
+  accent-color: #a4ffaf;
+  cursor: pointer;
+}
+
+.fuerza {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #18171f;
+  padding: 16px 24px;
+  color: #817d92;
+}
+
+.fuerza-derecha {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#texto-fuerza {
+  color: #e6e5ea;
+  font-size: 18px;
+}
+
+.barras {
+  display: flex;
+  gap: 6px;
+}
+
+.barras i {
+  width: 10px;
+  height: 28px;
+  border: 2px solid #e6e5ea;
+}
+
+/* Colores según la fuerza */
+.muy-debil i:nth-child(-n + 1) { background: #f64a4a; border-color: #f64a4a; }
+.debil i:nth-child(-n + 2) { background: #fb7c58; border-color: #fb7c58; }
+.media i:nth-child(-n + 3) { background: #f8cd65; border-color: #f8cd65; }
+.fuerte i:nth-child(-n + 4) { background: #a4ffaf; border-color: #a4ffaf; }
+
+.error {
+  min-height: 18px;
+  margin: 0;
+  color: #f64a4a;
+  font-size: 14px;
+}
+
+.generar {
+  background: #a4ffaf;
+  color: #24232c;
+  border: 2px solid #a4ffaf;
+  padding: 18px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.generar:hover {
+  background: transparent;
+  color: #a4ffaf;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de contraseñas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Generador de contraseñas</h1>
+
+    <div class="resultado">
+      <span id="password" class="vacio">P4$5W0rD!</span>
+      <button id="copiar" type="button" title="Copiar">Copiar</button>
+    </div>
+    <p id="copiado" class="copiado"></p>
+
+    <form id="formulario" class="tarjeta">
+      <div class="fila">
+        <label for="longitud">Longitud</label>
+        <span id="valor-longitud" class="numero">12</span>
+      </div>
+      <input type="range" id="longitud" min="8" max="32" value="12">
+
+      <label class="opcion">
+        <input type="checkbox" id="mayusculas" checked>
+        Incluir mayúsculas
+      </label>
+      <label class="opcion">
+        <input type="checkbox" id="minusculas" checked>
+        Incluir minúsculas
+      </label>
+      <label class="opcion">
+        <input type="checkbox" id="numeros" checked>
+        Incluir números
+      </label>
+      <label class="opcion">
+        <input type="checkbox" id="simbolos" checked>
+        Incluir símbolos
+      </label>
+
+      <div class="fuerza">
+        <span>FUERZA</span>
+        <div class="fuerza-derecha">
+          <span id="texto-fuerza"></span>
+          <div class="barras">
+            <i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+
+      <p id="error" class="error"></p>
+
+      <button type="submit" class="generar">GENERAR →</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
