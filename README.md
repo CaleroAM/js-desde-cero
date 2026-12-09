@@ -1,0 +1,17 @@
+# JavaScript desde Cero
+
+Repositorio del módulo 1 del Course Frontend (DEV.F): ejercicios y proyectos de JavaScript básico.
+
+## Proyectos
+
+| # | Proyecto | Archivo |
+|---|----------|---------|
+| 1 | Introducción a JavaScript: tipos de dato con `typeof` | [`tipos-de-dato.js`](tipos-de-dato.js) |
+
+## Cómo ejecutar
+
+```bash
+node tipos-de-dato.js
+```
+
+O abre `index.html` en el navegador y revisa la consola (F12).
