@@ -10,6 +10,7 @@ Repositorio del módulo 1 del Course Frontend (DEV.F): ejercicios y proyectos de
 | 2 | Comparaciones y decisiones: evaluador de notas | [`evaluador-notas.js`](evaluador-notas.js) |
 | 3 | Arreglos y ciclos: clasificación de frutas | [`clasificacion-frutas.js`](clasificacion-frutas.js) |
 | 4 | Funciones: seguimiento de libros | [`seguimiento-libros.js`](seguimiento-libros.js) |
+| 5 | Objetos: objeto libro | [`objeto-libro.js`](objeto-libro.js) |
 
 ## Cómo ejecutar
 
